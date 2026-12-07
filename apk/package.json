@@ -1,0 +1,11 @@
+{
+  "name": "fadailsalat-apk",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Application Android de « Fadâ'il as-Salât – Les mérites de la prière », construite à partir du site",
+  "dependencies": {
+    "@capacitor/android": "7.6.11",
+    "@capacitor/cli": "7.6.11",
+    "@capacitor/core": "7.6.11"
+  }
+}

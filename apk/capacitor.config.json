@@ -1,0 +1,9 @@
+{
+  "appId": "fr.almeldawy.fadailsalat",
+  "appName": "Fadâ'il as-Salât",
+  "webDir": "www",
+  "android": {
+    "adjustMarginsForEdgeToEdge": "force",
+    "backgroundColor": "#f7f3ea"
+  }
+}
